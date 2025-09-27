@@ -3,7 +3,7 @@ import puppeteer from "puppeteer";
 
 const app = express();
 
-app.get("/screenshot", async (req, res) => {
+app.get("/api/screenshot", async (req, res) => {
     const url = req.query.url
     if (!url || typeof url !== "string") {
         res.status(400).send("Missing url");
